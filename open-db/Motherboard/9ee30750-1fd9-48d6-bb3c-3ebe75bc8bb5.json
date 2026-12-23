@@ -1,0 +1,186 @@
+{
+  "opendb_id": "9ee30750-1fd9-48d6-bb3c-3ebe75bc8bb5",
+  "weight": null,
+  "socket": "sTR5",
+  "form_factor": "SSI EEB",
+  "chipset": "AMD WRX90",
+  "memory": {
+    "max": 2048,
+    "ram_type": "DDR5",
+    "slots": 8
+  },
+  "color": [
+    "BLACK"
+  ],
+  "lighting": [
+    "ARGB"
+  ],
+  "pcie_slots": [
+    {
+      "gen": "5.0",
+      "quantity": 6,
+      "lanes": 16
+    },
+    {
+      "gen": "5.0",
+      "quantity": 1,
+      "lanes": 8
+    }
+  ],
+  "m2_slots": [
+    {
+      "size": "2260/2280/22110",
+      "key": "M",
+      "interface": "PCIe 5.0 x4"
+    },
+    {
+      "size": "2260/2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    }
+  ],
+  "storage_devices": {
+    "sata_6_gb_s": 4,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
+  "onboard_ethernet": [
+    {
+      "speed": "10 Gb/s",
+      "controller": "Intel X710-AT2"
+    },
+    {
+      "speed": "10 Gb/s",
+      "controller": "Intel X710-AT2"
+    },
+    {
+      "speed": "1 Gb/s",
+      "controller": "Realtek RTL8211F"
+    }
+  ],
+  "wireless_networking": null,
+  "usb_headers": {
+    "usb_2_0": 4,
+    "usb_3_2_gen_1": 2,
+    "usb_3_2_gen_2": null,
+    "usb_3_2_gen_2x2": 1,
+    "usb_4": null,
+    "usb_4_80g": null
+  },
+  "fan_headers": {
+    "cpu_fan": 2,
+    "case_fan": 3,
+    "pump": null,
+    "cpu_opt": null
+  },
+  "rgb_headers": {
+    "argb_5v": 2,
+    "rgb_12v": null
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 3,
+    "thunderbolt": null,
+    "com_port": 1
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": [
+      "8-pin",
+      "8-pin",
+      "6-pin",
+      "6-pin"
+    ]
+  },
+  "ecc_support": true,
+  "raid_support": true,
+  "back_connect_connectors": null,
+  "bios_features": {
+    "flashback": false,
+    "clear_cmos": true
+  },
+  "audio": {
+    "chipset": "Realtek ALC1220",
+    "channels": "7.1"
+  },
+  "back_panel_ports": [
+    "1 x DisplayPort 1.1a",
+    "1 x Optical SPDIF Out Port",
+    "2 x USB4 Type-C Ports (40 Gb/s)",
+    "4 x USB 3.2 Gen2 Type-A Ports (10 Gb/s)",
+    "2 x USB 3.2 Gen1 Type-A Ports",
+    "2 x RJ-45 LAN Ports",
+    "1 x RJ45 Dedicated IPMI LAN Port",
+    "1 x Line Out Jack (Gold Audio Jack)",
+    "1 x Microphone Input Jack (Gold Audio Jack)"
+  ],
+  "display_outputs": [
+    {
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "DisplayPort 1.1a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "connector_label": "DP1",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "resolution": {
+            "horizontalRes": 1920,
+            "verticalRes": 1200
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "dsc": null,
+          "hdr": null
+        }
+      ]
+    }
+  ],
+  "general_product_information": {
+    "newegg_sku": "N82E16813162155",
+    "manufacturer_url": "https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.asp"
+  },
+  "metadata": {
+    "name": "ASRock WRX90 WS EVO",
+    "manufacturer": "ASRock",
+    "series": "WS",
+    "variant": "WRX90 EVO",
+    "releaseYear": 2024,
+    "manufacturer_color": "Black"
+  },
+  "identifiers": {
+    "version": 1,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "90-MXBMH0-A0UAYZ",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "WRX90 WS EVO",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4710483945199",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813162155",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
+  }
+}
