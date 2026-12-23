@@ -70,8 +70,8 @@
   "fan_headers": {
     "cpu_fan": 2,
     "case_fan": 3,
-    "pump": null,
-    "cpu_opt": null
+    "pump": 1,
+    "cpu_opt": 0
   },
   "rgb_headers": {
     "argb_5v": 2,
