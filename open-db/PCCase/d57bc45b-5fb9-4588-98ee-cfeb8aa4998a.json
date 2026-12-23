@@ -1,5 +1,6 @@
 {
   "opendb_id": "d57bc45b-5fb9-4588-98ee-cfeb8aa4998a",
+  "physicalFixedCase": false,
   "form_factor": "Mini ITX Tower",
   "supported_motherboard_form_factors": ["Mini-ITX"],
   "color": ["BLACK"],
@@ -11,7 +12,7 @@
   "has_transparent_side_panel": false,
   "front_usb_ports": ["1 x USB 3.2 Gen 2 Type-C"],
   "max_video_card_length": 325,
-  "max_cpu_cooler_height": 88,
+  "max_cpu_cooler_height": 73,
   "power_supply_shroud": false,
   "expansion_slots": 0,
   "riser_expansion_slots": 3,
@@ -27,6 +28,7 @@
     "name": "NCASE FORMD T1 V2.5 Black",
     "manufacturer": "NCASE",
     "series": "FORM T1 V2.5",
+    "releaseYear": 2024,
     "manufacturer_color": "Black"
   },
   "general_product_information": {
